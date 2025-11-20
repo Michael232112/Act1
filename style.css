@@ -1,0 +1,40 @@
+body {
+    font-family: 'Creepster', cursive;
+    background-color: #1a001a; /* Dark purple */
+    color: #ccff33; /* Neon green */
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    overflow: hidden; /* Hide scrollbars for a cleaner look */
+}
+
+h1 {
+    color: #ff00ff; /* Neon pink */
+    font-size: 3em;
+    text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff, 0 0 30px #ff00ff;
+    animation: pulse 1.5s infinite alternate;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    100% { transform: scale(1.05); }
+}
+
+.intro p {
+    font-size: 1.5em;
+    animation: eerie-glow 2s infinite alternate;
+}
+
+@keyframes eerie-glow {
+    0% { text-shadow: 0 0 5px #ccff33; }
+    100% { text-shadow: 0 0 15px #ccff33, 0 0 25px #ccff33; }
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: #330033;
+    padding: 10px;
+    border-top: 2px solid #ff00ff;
+}
