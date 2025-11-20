@@ -1,43 +1,40 @@
 body {
-    font-family: Arial, sans-serif;
+    font-family: 'Creepster', cursive;
+    background-color: #1a001a; /* Dark purple */
+    color: #ccff33; /* Neon green */
+    text-align: center;
     margin: 0;
     padding: 0;
-    background-color: #f4f4f4;
-    color: #333;
+    overflow: hidden; /* Hide scrollbars for a cleaner look */
 }
 
-header {
-    background-color: #333;
-    color: #fff;
-    padding: 1em 0;
-    text-align: center;
+h1 {
+    color: #ff00ff; /* Neon pink */
+    font-size: 3em;
+    text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff, 0 0 30px #ff00ff;
+    animation: pulse 1.5s infinite alternate;
 }
 
-header nav ul {
-    list-style: none;
-    padding: 0;
+@keyframes pulse {
+    0% { transform: scale(1); }
+    100% { transform: scale(1.05); }
 }
 
-header nav ul li {
-    display: inline;
-    margin: 0 10px;
+.intro p {
+    font-size: 1.5em;
+    animation: eerie-glow 2s infinite alternate;
 }
 
-header nav ul li a {
-    color: #fff;
-    text-decoration: none;
-}
-
-main {
-    padding: 20px;
+@keyframes eerie-glow {
+    0% { text-shadow: 0 0 5px #ccff33; }
+    100% { text-shadow: 0 0 15px #ccff33, 0 0 25px #ccff33; }
 }
 
 footer {
-    text-align: center;
-    padding: 20px;
-    background-color: #333;
-    color: #fff;
     position: fixed;
-    width: 100%;
     bottom: 0;
+    width: 100%;
+    background-color: #330033;
+    padding: 10px;
+    border-top: 2px solid #ff00ff;
 }
